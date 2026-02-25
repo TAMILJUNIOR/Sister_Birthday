@@ -1,0 +1,154 @@
+body{
+margin:0;
+font-family:'Segoe UI';
+text-align:center;
+}
+
+/* ===== LOGIN + HOME + LETTER + VIDEO ===== */
+
+.center{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(135deg,#b11226,#ffffff);
+}
+
+.card{
+background:white;
+color:#b11226;
+padding:40px;
+border-radius:20px;
+box-shadow:0 15px 40px rgba(0,0,0,0.3);
+}
+
+h1{
+color:#b11226;
+}
+
+button{
+margin:10px;
+padding:12px 28px;
+border:none;
+border-radius:30px;
+background:#b11226;
+color:white;
+cursor:pointer;
+font-size:16px;
+transition:0.3s;
+}
+
+button:hover{
+background:black;
+}
+
+/* ===== LETTER PAGE ===== */
+
+.letter-page{
+min-height:100vh;
+padding:40px;
+background:white;
+color:#b11226;
+}
+
+.letter-page p{
+max-width:600px;
+margin:auto;
+font-size:17px;
+line-height:1.8;
+}
+
+/* ===== GALLERY PAGE (BLACK + GREY MOOD) ===== */
+
+body:has(.gallery){
+background:#0e0e0e;
+color:white;
+}
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+padding:40px;
+}
+
+.photo-card{
+background:#1e1e1e;
+color:#ccc;
+padding:15px;
+border-radius:15px;
+width:250px;
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+transition:0.3s;
+}
+
+.photo-card:hover{
+transform:scale(1.05);
+}
+
+.photo-card img{
+width:100%;
+border-radius:12px;
+}
+
+.photo-card p{
+margin-top:10px;
+font-size:14px;
+color:#aaa;
+}
+
+/* ===== VIDEO PAGE ===== */
+
+video{
+margin-top:20px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+/* LETTER BACKGROUND IMAGE */
+
+/* LETTER BACKGROUND */
+
+.letter-bg{
+background:url("images/letter.jpg") no-repeat center center;
+background-size:cover;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px;
+}
+
+.letter-overlay{
+background:rgba(255,255,255,0.85);
+color:#b11226;
+padding:30px;
+border-radius:20px;
+max-width:700px;
+line-height:1.7;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* MAKE IT LOOK LIKE A REAL LETTER */
+
+.letter-overlay{
+background:rgba(255,255,255,0.92);
+color:#b11226;
+padding:40px 50px;
+border-radius:15px;
+max-width:650px;
+line-height:1.9;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+text-align:left;              /* IMPORTANT */
+font-family: "Georgia", serif;
+}
+
+.letter-overlay h1{
+text-align:center;
+margin-bottom:30px;
+}
+
+.letter-overlay p{
+white-space:pre-line;        /* keeps line breaks */
+font-size:16px;
+}

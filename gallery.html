@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Our Memories 📸</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+body{
+background:black;
+color:white;
+text-align:center;
+}
+
+.slideshow-container{
+max-width:400px;
+margin:40px auto;
+position:relative;
+}
+
+.slide{display:none;}
+
+.slide img{
+width:100%;
+border-radius:15px;
+}
+
+.memory{
+margin-top:12px;
+color:#ccc;
+font-size:15px;
+}
+
+.prev,.next{
+cursor:pointer;
+position:absolute;
+top:50%;
+padding:10px;
+font-size:22px;
+color:white;
+user-select:none;
+}
+
+.prev{left:0;}
+.next{right:0;}
+</style>
+</head>
+
+<body>
+
+<h1>Our Memories 🖤</h1>
+
+<div class="slideshow-container">
+
+<!-- 41 Slides -->
+
+<div class="slide"><img src="images/kilavi.jpeg"><p class="memory">Introducing the world best sisterrrr❤️. Btw always saroja devi vibes dhan la...🤭</p></div>
+<div class="slide"><img src="images/alagi.jpeg"><p class="memory">Aww..so cute right..Do u remember this fashion show in saraswati ambal school..ur first beauty peagant😅❤️</p></div>
+<div class="slide"><img src="images/tanjore.jpeg"><p class="memory">This was u and mummy in thanjavur periya kovil...look how small u r and less annoying😅❤️ btw dont kill me for that statement😅</p></div>
+<div class="slide"><img src="images/one year.jpeg"><p class="memory">It is ur one year old birthday photo.😍 and u know what u still look like the same cute beautifull doll💗😭❤️</p></div>
+<div class="slide"><img src="images/fam.jpeg"><p class="memory">This is our family..our beautiful cute little family..do u remember the day..our house warming function and us wear same design dress..❤️apram epo dress vaangunaalum twins madhiri ore design la dress edupom la...since childhood🥹🥹</p></div>
+
+<div class="slide"><img src="images/amma ponnu.jpeg"><p class="memory">U and amma❤️ god knew what he was doing when he wired you just like zerox copy of amma🤭</p></div>
+<div class="slide"><img src="images/appa ponnu.jpeg"><p class="memory">ahhhhh...this is my fav pic of u and appa..always...😁u r the real dad little princess di❤️</p></div>
+<div class="slide"><img src="images/ammachi fav.jpeg"><p class="memory">Ammachi and u ..everyday she is missing you and praying for only ur health and well being..❤️</p></div>
+<div class="slide"><img src="images/carzy selfie.jpeg"><p class="memory">Look how crazy we r together🤣🤣❤️</p></div>
+<div class="slide"><img src="images/carzy selfie 2.jpeg"><p class="memory">ahhh..there goes another crazy sisters..🤣🤣❤️.cha always fun dhan la..other than the times we fight like real crazy people😁😅</p></div>
+
+<div class="slide"><img src="images/evil.jpeg"><p class="memory">u r a little bit evil queen..😅i can see it in ur eyes👀❤️</p></div>
+<div class="slide"><img src="images/evil2.jpeg"><p class="memory">just reconfirmation😅😅❤️</p></div>
+<div class="slide"><img src="images/fav1.jpeg"><p class="memory">three of us...my favorite picture of us..💗❤️do u remember kodaikanal days..guna cave..and cycle ride and everything😁</p></div>
+<div class="slide"><img src="images/fav2.jpeg"><p class="memory">My next favorite of us together..❤️cha..santhosh will never fit in like he used to be..perusu aagitan🫠</p></div>
+<div class="slide"><img src="images/queen herself.jpeg"><p class="memory">Queen herself😍❤️ no more comments needed..</p></div>
+
+<div class="slide"><img src="images/video call.jpeg"><p class="memory">look how effortlessly beautiful u r..👀even in blurry video calls🫠❤️</p></div>
+<div class="slide"><img src="images/hugsy.jpeg"><p class="memory">The day our entire family cried in one room...the day u were prepared to far away from us....the day this life made my sister go far away from me😭😭😭</p></div>
+<div class="slide"><img src="images/poonai.jpeg"><p class="memory">Well u know who it is🤭🤭❤️</p></div>
+<div class="slide"><img src="images/rich.jpeg"><p class="memory">We literally have to recreate this lalli..❤️</p></div>
+<div class="slide"><img src="images/u&mama.jpeg"><p class="memory">u and mama❤️</p></div>
+
+<div class="slide"><img src="images/u&mama2.jpeg"><p class="memory">it was ur initial days..so cutie pootie couples..❤️</p></div>
+<div class="slide"><img src="images/waterfalls.jpeg"><p class="memory">do u remember this...such an amazing day it was💗</p></div>
+<div class="slide"><img src="images/crazy video call.jpeg"><p class="memory">And back to carzinesss....near or far nobody can stop us from being crazy🤭❤️</p></div>
+<div class="slide"><img src="images/pichai.jpeg"><p class="memory">always the begger pose🤣🤣❤️</p></div>
+<div class="slide"><img src="images/white coat 2.jpeg"><p class="memory">ur dream..and it is true now🙂‍↕️❤️</p></div>
+<div class="slide"><img src="images/us and nilani.jpeg"><p class="memory">u, me and nilani..❤️</p></div>
+<div class="slide"><img src="images/ghibli.jpeg"><p class="memory">Finally...it is us...i love you sooo much🫂❤️</p></div>
+
+<a class="prev" onclick="plusSlides(-1)">❮</a>
+<a class="next" onclick="plusSlides(1)">❯</a>
+
+</div>
+
+<button onclick="location.href='home.html'">⬅ Back</button>
+
+<script>
+let slideIndex=1;
+showSlides(slideIndex);
+
+function plusSlides(n){
+showSlides(slideIndex+=n);
+}
+
+function showSlides(n){
+let i;
+let slides=document.getElementsByClassName("slide");
+if(n>slides.length){slideIndex=1}
+if(n<1){slideIndex=slides.length}
+for(i=0;i<slides.length;i++){
+slides[i].style.display="none";
+}
+slides[slideIndex-1].style.display="block";
+}
+</script>
+
+</body>
+</html>
