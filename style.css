@@ -207,3 +207,17 @@ width:80%;
 }
 
 }
+
+.birthday-video{
+width:100%;
+max-width:320px;
+height:auto;
+border-radius:15px;
+margin-top:15px;
+}
+
+@media (min-width:768px){
+.birthday-video{
+max-width:450px;
+}
+}
